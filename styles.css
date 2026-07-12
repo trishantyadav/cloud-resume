@@ -1,6 +1,130 @@
+/* Base Style Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #151564;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Sleek dark slate theme */
+    color: #b8ccdf;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+/* Container constraints for scannable layout */
+.resume-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #1e293b;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Header styling alignment */
+header {
     text-align: center;
-    padding: 50px;
+    border-bottom: 2px solid #1c2f37;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #233d48; /* Bright tech blue accent */
+    margin-bottom: 5px;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+.contact-info {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #3c526c;
+}
+
+.contact-info span {
+    margin: 0 10px;
+}
+
+/* General Layout Core Structure */
+section {
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #38bdf8;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 5px;
+}
+
+/* Skills Layout Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    background: #111827;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+@media(min-width: 600px) {
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.skill-category {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+/* Projects Block Layout */
+.project-card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.project-card h4 {
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    margin-bottom: 2px;
+}
+
+.project-meta {
+    font-size: 0.85rem;
+    color: #38bdf8;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.project-card ul {
+    margin-left: 20px;
+    color: #cbd5e1;
+}
+
+.project-card li {
+    margin-bottom: 8px;
+}
+
+/* Education Layout Formatting */
+.edu-item h4 {
+    color: #e2e8f0;
+}
+
+.edu-item p {
+    color: #94a3b8;
+    font-size: 0.95rem;
 }

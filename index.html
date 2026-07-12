@@ -1,11 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Cloud Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Engineer Portfolio | Resume</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Hello World, my automated pipeline works!</h1>
-    <p>Welcome to my automated resume website.</p>
+    <div class="resume-container">
+        <header>
+            <h1>Trishant yadav</h1>
+            <h2>Future Cloud Engineer</h2>
+            <div class="contact-info">
+                <span>📧 workaholic@gmail.com</span> | 
+                <span>🌐 d3876ubmmc6ugt.cloudfront.net</span> | 
+                <span>💼 linkedin.com/in/trishant</span>
+            </div>
+        </header>
+
+        <section class="skills-section">
+            <h3>Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Cloud Platforms:</strong> AWS (S3, CloudFront, IAM)
+                </div>
+                <div class="skill-category">
+                    <strong>DevOps & CI/CD:</strong> GitHub Actions, Git
+                </div>
+                <div class="skill-category">
+                    <strong>Web Development:</strong> HTML5, CSS3, JavaScript
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <h3>Featured Cloud Projects</h3>
+            <div class="project-card">
+                <h4>Automated Resume Deployment Pipeline</h4>
+                <p class="project-meta">AWS S3 | CloudFront | GitHub Actions</p>
+                <ul>
+                    <li>Designed an enterprise-grade hosting setup utilizing an AWS S3 origin locked behind Origin Access Control (OAC) for maximum security.</li>
+                    <li>Configured a global AWS CloudFront distribution to cache and deliver content securely via HTTPS with minimal latency.</li>
+                    <li>Built a complete CI/CD automation pipeline using GitHub Actions that builds, pushes, and triggers cache invalidation automatically upon code commit.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="education-section">
+            <h3>Education & Certifications</h3>
+
+            <div class="edu-item">
+                <h4>Bachelor of Science in Computer Science</h4>
+                <p>Vellore Institute of Technology — 2029</p>
+            </div>
+
+            <div class="edu-item">
+                <h4>Higher Secondary Education (Class XII)</h4>
+                <p>Velammal Vidyalaya — 2025</p> 
+            </div>
+        </section>
+    </div>    
 </body>
 </html>
