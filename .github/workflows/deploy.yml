@@ -25,4 +25,4 @@ jobs:
     # Step 3: Copy your local files directly into your private S3 bucket
     - name: Deploy to S3
       run: |
-        aws s3 sync . s3://YOUR-S3-BUCKET-NAME --exclude ".git/*" --exclude ".github/*"
+        aws s3 sync . s3://terrysmurfus --exclude ".git/*" --exclude ".github/*"
