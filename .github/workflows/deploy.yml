@@ -1,0 +1,28 @@
+name: Deploy Resume to AWS
+
+on:
+  push:
+    branches:
+      - main  # Triggers the automation whenever you push code to the main branch
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    # Step 1: Download your HTML/CSS code onto the GitHub runner machine
+    - name: Checkout Code
+      uses: actions/checkout@v4
+
+    # Step 2: Log into your AWS account securely using your stored secrets
+    - name: Configure AWS Credentials
+      uses: aws-actions/configure-aws-credentials@v4
+      with:
+        aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        aws-region: ap-south-1 # Since your bucket is in Mumbai
+
+    # Step 3: Copy your local files directly into your private S3 bucket
+    - name: Deploy to S3
+      run: |
+        aws s3 sync . s3://YOUR-S3-BUCKET-NAME --exclude ".git/*" --exclude ".github/*"
