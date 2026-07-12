@@ -17,7 +17,7 @@ body {
 .resume-container {
     max-width: 800px;
     margin: 0 auto;
-    background-color: #1e293b;
+    background-color: #5e708c;
     padding: 40px;
     border-radius: 12px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
@@ -26,14 +26,14 @@ body {
 /* Header styling alignment */
 header {
     text-align: center;
-    border-bottom: 2px solid #1c2f37;
+    border-bottom: 2px solid #7cb1c8;
     padding-bottom: 20px;
     margin-bottom: 30px;
 }
 
 header h1 {
     font-size: 2.5rem;
-    color: #233d48; /* Bright tech blue accent */
+    color: #72abc4; /* Bright tech blue accent */
     margin-bottom: 5px;
 }
 
@@ -46,7 +46,7 @@ header h2 {
 .contact-info {
     margin-top: 15px;
     font-size: 0.9rem;
-    color: #3c526c;
+    color: #7ea7da;
 }
 
 .contact-info span {
